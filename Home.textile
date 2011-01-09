@@ -4,6 +4,9 @@ No plugin called 'stuff_to_do_plugin' - please use the full name of a loaded plu
 
 I apologize for adding it here. i couldn't find a section for bug reports.
 
+Solution: Make sure the plugin is installed to vendor/plugins/stuff_to_do_plugin
+Note: if you did git clone you need to rename the redmine-stuff-to-do-plugin to stuff_to_do_plugin
+
 
 
 Welcome to the redmine-stuff-to-do-plugin wiki!
