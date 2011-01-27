@@ -1,3 +1,9 @@
+It'd be fantastic if this project had an issues page.
+
+That said, here's my problem:
+
+The filter list for stuff to do is cumbersome as all get out; perhaps the ability to control the sort order of the list would suffice to make it easier to use?
+
 I get this error when clicking 'stuff to do':
  Showing vendor/plugins/redmine-stuff-to-do-plugin/app/views/stuff_to_do/index.html.erb where line #32 raised:
 No plugin called 'stuff_to_do_plugin' - please use the full name of a loaded plugin.
