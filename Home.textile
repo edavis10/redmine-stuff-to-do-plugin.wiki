@@ -16,3 +16,13 @@ Note: if you did git clone you need to rename the redmine-stuff-to-do-plugin to 
 
 
 Welcome to the redmine-stuff-to-do-plugin wiki!
+
+*Issue #2*
+
+I'd like to second Chris' request for an Issue page!  In the meantime, here's a feature request:
+
+It would really be helpful if the Redmine contextual menu was made available by right-clicking tasks in Stuff-To-Do.
+
+Great plugin!
+
+-Adam
