@@ -6,7 +6,7 @@ That said, here's my problem:
 
 The filter list for stuff to do is cumbersome as all get out; perhaps the ability to control the sort order of the list would suffice to make it easier to use?
 
-*Issue #2 Error: No plugin called 'stuff_to_do_plugin' [Resolved]*
+*Issue #2 - No plugin called 'stuff_to_do_plugin' [Resolved]*
 
 I get this error when clicking 'stuff to do':
  Showing vendor/plugins/redmine-stuff-to-do-plugin/app/views/stuff_to_do/index.html.erb where line #32 raised:
