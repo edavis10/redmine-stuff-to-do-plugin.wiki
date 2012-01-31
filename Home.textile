@@ -1,4 +1,4 @@
-The issues page is here: https://projects.littlestreamsoftware.com/projects/redmine-stuff-to-do/issues
+The issues page is here: "Redmine stuff_to_do plugin Issues Page":https://projects.littlestreamsoftware.com/projects/redmine-stuff-to-do/issues
 
 *Issue #1 - Filter list sort order*
 
