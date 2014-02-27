@@ -33,3 +33,19 @@ I really enjoy working with this plugin!
 
 Thanks,
 -Adam
+
+*Issue #4 - Merge the forks that make this plugin available to Redmine 2.x*
+
+There are two forks that make this plugin available to Redmine 2.x, which I have successfully installed in my Redmine 2.3.3.stable. It would be awesome if this "official" repo would support 2.x, too.
+
+*Issue #5 - Make the number of issues in the two lists configurable*
+
+Depending on how fine you define your issues, 5 issues can be very little. An alternative approach to changing the number of issues would be to limit the issues by estimated time instead of number.
+
+*Issue #6 - Add a "Add to ToDo" in the context menu of an issue*
+
+This would be really awesome, if there was such a context menu entry that would add the ticket to the list and then show the list (so it can be sorted to the right position).
+Since we are planning our projects months ahead, we have sometimes > 100 tickets per user, so the list in the ToDo pane is now feasible for us. It would be easier to use the normal issue list or Roadmap to populate the ToDo pane.
+
+
+
